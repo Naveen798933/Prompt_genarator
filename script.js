@@ -47,7 +47,7 @@ if (!still) $$('.tilt').forEach(c => {
 });
 
 const io = new IntersectionObserver(es => es.forEach(x => x.isIntersecting && x.target.classList.add('show')), {threshold:.1});
-$$('section:not(.hero) > *').forEach(e => { if (!e.classList.contains('tilt')) { e.classList.add('reveal'); io.observe(e); } });
+$$('section:not(.hero):not(#story) > *').forEach(e => { if (!e.classList.contains('tilt')) { e.classList.add('reveal'); io.observe(e); } });
 
 // 3D rotating dot globe (no libraries)
 const cv = $('#globe'), g = cv.getContext('2d'), N = 650;

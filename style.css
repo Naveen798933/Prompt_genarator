@@ -48,3 +48,35 @@ footer{text-align:center;padding:30px;color:var(--mute);border-top:1px solid var
 .reveal.show{opacity:1;translate:0 0}
 @media(max-width:640px){nav a{display:none}.logo{font-size:.9rem}#globe{opacity:.45}}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;translate:0}html{scroll-behavior:auto}}
+
+/* motion */
+#progress{position:fixed;top:0;left:0;width:100%;height:4px;z-index:20;background:linear-gradient(90deg,var(--a),var(--b));transform-origin:left;scale:0 1}
+.ticker{overflow:hidden;white-space:nowrap;border-block:1px solid var(--line);padding:12px 0;font-weight:700;color:var(--a)}
+.ticker div{display:inline-block;animation:run 22s linear infinite}
+.ticker span{padding:0 28px}
+@keyframes run{to{transform:translateX(-50%)}}
+#story{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+#story h2{grid-column:1/-1;margin:0}
+#art{position:sticky;top:18vh;height:60vh;display:grid;place-items:center;align-self:start}
+#art svg{width:100%;height:100%;animation:in .6s ease}
+.scene{min-height:70vh;display:flex;flex-direction:column;justify-content:center;opacity:.25;transition:opacity .4s,translate .4s;translate:30px 0}
+.scene.on{opacity:1;translate:0 0}
+.scene h3{font-size:1.6rem}.scene p{color:var(--mute)}
+@keyframes in{from{opacity:0;transform:scale(.85) translateY(20px)}}
+#art .bob{animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px)}}
+#art .dash{animation:dash 1.2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-38}}
+#art .ping{transform-box:fill-box;transform-origin:center;animation:ping 1.6s ease-out infinite}
+@keyframes ping{to{transform:scale(3);opacity:0}}
+#art .grow,#art .rise{transform-box:fill-box;animation:grow .8s ease both}
+#art .grow{transform-origin:left}@keyframes grow{from{transform:scaleX(0)}}
+#art .rise{transform-origin:bottom;animation-name:rise}@keyframes rise{from{transform:scaleY(0)}}
+#art .msg,#art .pop{animation:in .6s ease both}
+#art .msg{transform-box:fill-box}
+@media(max-width:760px){
+ #story{display:block}
+ #art{top:64px;height:40vh;background:var(--bg);z-index:2}
+ .scene{min-height:55vh;translate:0 30px;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){#art *,.ticker div{animation:none!important}.scene{opacity:1;translate:0}}

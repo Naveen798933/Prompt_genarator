@@ -4,100 +4,90 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Websites & Software for Local Businesses | Vijayawada</title>
-<meta name="claude:search" content="Landing page for a web and software studio serving local businesses, with a 3D dot globe, sample phone designs, an English and Telugu toggle and an enquiry form.">
 <meta name="description" content="Websites, billing software and booking apps for local businesses in Vijayawada.">
-<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;600&family=Noto+Sans+Telugu:wght@400;700&display=swap">
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-<div id="progress" aria-hidden="true"></div>
+<div id="loader"><b data-brand></b><span></span></div>
+<div id="progress"></div>
+<div id="glow" aria-hidden="true"></div>
 <header>
   <a class="logo" href="#top" data-brand></a>
-  <nav>
-    <a href="#services" data-te="సేవలు">Services</a>
-    <a href="#demos" data-te="డిజైన్లు">Designs</a>
-    <a href="req_Collector.html">req_Collector</a>
-    <a href="#process" data-te="విధానం">Process</a>
-    <button id="lang" type="button">తెలుగు</button>
-  </nav>
+  <nav><a href="#work" data-te="డిజైన్లు">Designs</a><a href="#services" data-te="సేవలు">Services</a><a href="req_Collector.html">req_Collector</a><button id="lang" type="button">తెలుగు</button><a class="btn small" href="#contact" data-te="సంప్రదించండి">Talk to us</a></nav>
 </header>
-
 <main id="top">
 <section class="hero">
-  <canvas id="globe" aria-hidden="true"></canvas>
-  <div class="hero-text">
-    <p class="eyebrow"><span data-city></span> · <span data-te="లోకల్ వ్యాపారాల కోసం">For local businesses</span></p>
-    <h1 data-te="మీ షాప్‌ని <em>ఆన్‌లైన్‌లో</em> నిలబెడదాం">Put your shop <em>on the map</em> online</h1>
-    <p data-te="మీ వ్యాపారానికి సరిపోయే వెబ్‌సైట్లు, బిల్లింగ్ సాఫ్ట్‌వేర్, బుకింగ్ యాప్‌లు.">Websites, billing software and booking apps built around the way your business works.</p>
-    <div class="cta">
-      <a class="btn" href="#contact" data-te="ఫ్రీ డెమో అడగండి">Get a free demo</a>
-      <a class="btn ghost" href="#demos" data-te="డిజైన్లు చూడండి">See designs</a>
-      <a class="btn ghost" href="req_Collector.html" data-te="మీ అవసరాలు చెప్పండి">Share your requirements</a>
-    </div>
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="hero-copy">
+    <p class="pill"><span class="dot"></span><span data-city></span> · <span data-te="లోకల్ వ్యాపారాల కోసం">For local businesses</span></p>
+    <h1 data-split data-te="మీ షాప్‌ని *ఆన్‌లైన్‌లో* వెలిగిద్దాం">Make your shop *impossible* to miss</h1>
+    <p class="lead" data-te="కస్టమర్లను ఆకట్టుకునే వెబ్‌సైట్లు, బిల్లింగ్ సాఫ్ట్‌వేర్, బుకింగ్ యాప్‌లు.">Websites, billing software and booking apps that make customers stop, look and order.</p>
+    <div class="cta"><a class="btn magnet" href="#contact" data-te="ఫ్రీ డెమో అడగండి">Get a free demo</a><a class="btn line magnet" href="req_Collector.html" data-te="మీ అవసరాలు చెప్పండి">Share requirements</a></div>
+  </div>
+  <div class="stage" aria-hidden="true">
+    <div class="browser"><div class="chrome"><i></i><i></i><i></i></div><div class="page"><div class="banner"><em class="plate"></em><p></p><p></p><q></q></div><div class="tiles"><span></span><span></span><span></span></div></div></div>
+    <div class="float f1"><b>✓</b><span data-te="కొత్త ఆర్డర్">New order</span></div>
+    <div class="float f2"><b>★</b><span data-te="బుకింగ్ వచ్చింది">Booking received</span></div>
+    <div class="float f3"><b>₹</b><span data-te="బిల్లు సిద్ధం">Bill ready</span></div>
   </div>
 </section>
 
-<div class="ticker" aria-hidden="true"><div><span>Websites ✦</span><span>Online orders ✦</span><span>Billing software ✦</span><span>Booking apps ✦</span><span>Google presence ✦</span><span>Websites ✦</span><span>Online orders ✦</span><span>Billing software ✦</span><span>Booking apps ✦</span><span>Google presence ✦</span><span>Websites ✦</span><span>Online orders ✦</span><span>Billing software ✦</span><span>Booking apps ✦</span><span>Google presence ✦</span><span>Websites ✦</span><span>Online orders ✦</span><span>Billing software ✦</span><span>Booking apps ✦</span><span>Google presence ✦</span></div></div>
+<div class="bands" aria-hidden="true"><div class="band a"><p></p></div><div class="band b"><p></p></div></div>
 
-<section id="story">
-  <h2 data-te="ఒక కస్టమర్ ప్రయాణం">How a customer reaches you</h2>
-  <div id="art"></div>
-  <div>
-    <div class="scene"><h3 data-te="వారు వెతుకుతారు">1. They search</h3><p data-te="మీ దగ్గర్లోని కస్టమర్ ఫోన్‌లో షాప్ కోసం వెతుకుతారు.">A customer nearby looks for a shop on their phone.</p></div>
-    <div class="scene"><h3 data-te="మిమ్మల్ని చూస్తారు">2. They find you</h3><p data-te="ధరలు, ఫోటోలు, సమయాలు ఒకే చోట కనిపిస్తాయి.">Your prices, photos and timings are all in one place.</p></div>
-    <div class="scene"><h3 data-te="ఆర్డర్ పంపుతారు">3. They order</h3><p data-te="ఒక్క ట్యాప్‌తో వాట్సాప్‌లో ఆర్డర్ వస్తుంది.">One tap sends the order to your WhatsApp.</p></div>
-    <div class="scene"><h3 data-te="మీరు లెక్క చూస్తారు">4. You keep track</h3><p data-te="బిల్లులు, స్టాక్, అమ్మకాలు ఒకే స్క్రీన్‌లో.">Bills, stock and sales sit on one screen.</p></div>
+<section class="statement">
+  <p data-split data-te="మీ కస్టమర్ ముందుగా ఫోన్‌లో చూస్తాడు. అక్కడ మీ షాప్ *అద్భుతంగా* కనిపించాలి.">Your customer checks their phone before they visit. What they see there should make them *walk in.*</p>
+</section>
+
+<section id="work">
+  <div class="head"><h2 data-split data-te="ప్రతి వ్యాపారానికి *ప్రత్యేక* రూపం">Every business gets its *own* look</h2><p data-te="ఇవి నమూనా డిజైన్లు, నిజమైన క్లయింట్లు కాదు.">Sample concepts, not real clients.</p></div>
+  <div class="rail">
+    <article class="shot s1"><div class="mock"><em>🍛</em><h4>Ruchulu</h4><ul><li></li><li></li><li></li></ul><q></q></div><h3 data-te="రెస్టారెంట్">Restaurant</h3><p data-te="థాలీ బిల్డర్, మెనూ, ఆర్డర్లు">Thali builder, menu, orders</p></article>
+    <article class="shot s2"><div class="mock"><em>🥬</em><h4>FreshCart</h4><ul><li></li><li></li><li></li></ul><q></q></div><h3 data-te="కిరాణా">Grocery</h3><p data-te="బాస్కెట్, డెలివరీ">Basket and delivery</p></article>
+    <article class="shot s3"><div class="mock"><em>💇</em><h4>Glow Studio</h4><ul><li></li><li></li><li></li></ul><q></q></div><h3 data-te="సెలూన్">Salon</h3><p data-te="సేవలు, స్లాట్ బుకింగ్">Services and slot booking</p></article>
+    <article class="shot s4"><div class="mock"><em>🩺</em><h4>CarePoint</h4><ul><li></li><li></li><li></li></ul><q></q></div><h3 data-te="క్లినిక్">Clinic</h3><p data-te="సమయాలు, అపాయింట్‌మెంట్">Timings and appointments</p></article>
   </div>
 </section>
 
 <section id="services">
-  <h2 data-te="మేము ఏం చేస్తాం">What we build</h2>
-  <div class="grid">
-    <article class="card tilt"><i>🌐</i><h3 data-te="బిజినెస్ వెబ్‌సైట్">Business website</h3><p data-te="మీ సేవలు, ఫోటోలు, అడ్రస్, వాట్సాప్ బటన్ ఒకే చోట.">Your services, photos, address and a WhatsApp button in one place.</p></article>
-    <article class="card tilt"><i>🛒</i><h3 data-te="ఆన్‌లైన్ ఆర్డర్లు">Online ordering</h3><p data-te="కస్టమర్లు ఇంటి నుంచే ఆర్డర్ చేయవచ్చు.">Customers browse your items and order from home.</p></article>
-    <article class="card tilt"><i>🧾</i><h3 data-te="బిల్లింగ్ & స్టాక్">Billing & stock</h3><p data-te="బిల్లులు, స్టాక్, రోజువారీ అమ్మకాల లెక్కలు.">Bills, stock levels and daily sales in one screen.</p></article>
-    <article class="card tilt"><i>📅</i><h3 data-te="అపాయింట్‌మెంట్ బుకింగ్">Appointment booking</h3><p data-te="క్లినిక్‌లు, సెలూన్లు, కోచింగ్ సెంటర్లకు.">For clinics, salons and coaching centres.</p></article>
-    <article class="card tilt"><i>📍</i><h3 data-te="Google లో కనిపించడం">Google presence</h3><p data-te="Google Maps & Business Profile సెటప్.">Google Maps and Business Profile setup.</p></article>
-    <article class="card tilt"><i>🛠️</i><h3 data-te="సపోర్ట్">Support</h3><p data-te="లాంచ్ తర్వాత మార్పులు, సహాయం.">Changes and help after launch.</p></article>
+  <h2 data-split data-te="మేము *తయారు* చేసేవి">What we *build*</h2>
+  <div class="stack">
+    <article class="c1"><span>🌐</span><h3 data-te="బిజినెస్ వెబ్‌సైట్">Business website</h3><p data-te="సేవలు, ఫోటోలు, అడ్రస్, వాట్సాప్ బటన్ ఒకే చోట.">Your services, photos, address and a WhatsApp button in one fast page.</p></article>
+    <article class="c2"><span>🛒</span><h3 data-te="ఆన్‌లైన్ ఆర్డర్లు">Online ordering</h3><p data-te="కస్టమర్లు ఇంటి నుంచే ఆర్డర్ చేయవచ్చు.">Customers pick items and send the order from home.</p></article>
+    <article class="c3"><span>🧾</span><h3 data-te="బిల్లింగ్ & స్టాక్">Billing & stock</h3><p data-te="బిల్లులు, స్టాక్, రోజువారీ అమ్మకాలు.">Bills, stock levels and daily sales on one screen.</p></article>
+    <article class="c4"><span>📅</span><h3 data-te="బుకింగ్ యాప్">Booking app</h3><p data-te="క్లినిక్‌లు, సెలూన్లు, కోచింగ్ సెంటర్లకు.">Slots for clinics, salons and coaching centres.</p></article>
   </div>
 </section>
 
-<section id="demos">
-  <h2 data-te="మీ వ్యాపారం ఎలా కనిపిస్తుంది?">How could your business look?</h2>
-  <p class="sub" data-te="ఇవి నమూనా డిజైన్లు. మీ రకం ఎంచుకోండి.">These are sample concepts. Pick your type.</p>
-  <div class="tabs">
-    <button type="button" class="on" data-demo="shop" data-te="కిరాణా">Grocery</button>
-    <button type="button" data-demo="food" data-te="రెస్టారెంట్">Restaurant</button>
-    <button type="button" data-demo="salon" data-te="సెలూన్">Salon</button>
-    <button type="button" data-demo="clinic" data-te="క్లినిక్">Clinic</button>
+<section class="process">
+  <h2 data-split data-te="*నాలుగు* దశల్లో లాంచ్">Live in *four* steps</h2>
+  <div class="track"><i></i>
+    <div class="step"><h3 data-te="మాట్లాడుకుందాం">Talk</h3><p data-te="మీ అవసరం చెప్పండి.">Tell us what you need.</p></div>
+    <div class="step"><h3 data-te="డిజైన్">Design</h3><p data-te="ముందు డెమో చూడండి.">See a demo first.</p></div>
+    <div class="step"><h3 data-te="తయారీ">Build</h3><p data-te="మీ అభిప్రాయంతో పూర్తి చేస్తాం.">We finish it with your feedback.</p></div>
+    <div class="step"><h3 data-te="లాంచ్">Launch</h3><p data-te="ఆన్‌లైన్‌లోకి, తర్వాత సపోర్ట్.">Go live, with support after.</p></div>
   </div>
-  <div class="phone tilt" id="phone"><div class="screen"><b id="dIcon"></b><h3 id="dName"></h3><p id="dLine"></p><ul id="dList"></ul><span class="fake" id="dBtn"></span></div></div>
-</section>
-
-<section id="process">
-  <h2 data-te="4 సులభ దశలు">Four simple steps</h2>
-  <ol class="steps">
-    <li><b data-te="మాట్లాడుకుందాం">Talk</b><span data-te="మీ అవసరం చెప్పండి.">Tell us what you need.</span></li>
-    <li><b data-te="డెమో">Demo</b><span data-te="ముందు డిజైన్ చూడండి.">See a design first.</span></li>
-    <li><b data-te="తయారీ">Build</b><span data-te="మీ అభిప్రాయంతో పూర్తి చేస్తాం.">We finish it with your feedback.</span></li>
-    <li><b data-te="లాంచ్">Launch</b><span data-te="ఆన్‌లైన్‌లోకి, తర్వాత సపోర్ట్.">Go live, with support after.</span></li>
-  </ol>
 </section>
 
 <section id="contact">
-  <h2 data-te="మీ వ్యాపారం గురించి చెప్పండి">Tell us about your business</h2>
-  <form id="form">
-    <input id="fName" required placeholder="Your name" data-te-ph="మీ పేరు">
-    <input id="fBiz" required placeholder="Business name / type" data-te-ph="వ్యాపారం పేరు / రకం">
-    <textarea id="fMsg" rows="3" placeholder="What do you need?" data-te-ph="మీకు ఏం కావాలి?"></textarea>
-    <button class="btn" data-te="WhatsApp లో పంపండి">Send on WhatsApp</button>
-    <p id="note" role="status"></p>
-  </form>
-  <p class="sub" id="direct"></p>
+  <div class="panel">
+    <h2 data-split data-te="మీ వ్యాపారం గురించి *చెప్పండి*">Tell us about your *business*</h2>
+    <form id="form">
+      <input id="fName" required placeholder="Your name" aria-label="Your name" data-te-ph="మీ పేరు">
+      <input id="fBiz" required placeholder="Business name / type" aria-label="Business" data-te-ph="వ్యాపారం పేరు / రకం">
+      <textarea id="fMsg" rows="3" placeholder="What do you need?" aria-label="Requirement" data-te-ph="మీకు ఏం కావాలి?"></textarea>
+      <button class="btn magnet" data-te="WhatsApp లో పంపండి">Send on WhatsApp</button>
+      <p id="note" role="status"></p>
+    </form>
+    <p id="direct"></p>
+  </div>
 </section>
 </main>
-<footer>© <span id="year"></span> <span data-brand></span> · <span data-city></span></footer>
+<footer><div class="giant" data-city></div><p>© <span id="year"></span> <span data-brand></span></p></footer>
 <script src="config.js"></script>
-<script src="script.js"></script>
-<script src="motion.js"></script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="home.js"></script>
 </body>
 </html>

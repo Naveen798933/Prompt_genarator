@@ -1,0 +1,37 @@
+// Business type knowledge. Kotha type kavali ante ikkada oka entry add cheyandi.
+// [label, noun, mood, [primary, background, accent], signature interaction, sections, features, CTA]
+const P = (label,noun,mood,colors,signature,sections,features,cta) => ({label,noun,mood,colors,signature,sections,features,cta});
+const TYPES = {
+ restaurant:P('Restaurant / Hotel','dish','warm, rich South Indian dining',['#7a1f16','#fff6e5','#e0a100'],
+  '"Build your table": tapping a dish flies it onto a round thali, and a live bill updates',
+  ['Hero with rotating thali','Build your table','Category scroller','Combo offers','Expanding photo gallery','3D page-flip menu book','Timings and location'],
+  ['WhatsApp ordering','Table reservation','Daily specials ticker','Menu book','Google Maps link'],'Order now'),
+ grocery:P('Grocery / Supermarket','product','fresh, clean and trustworthy',['#0f6b43','#f5fbf6','#ff8a00'],
+  '"Basket": items drop into a basket with a running total and a list that goes to WhatsApp',
+  ['Hero with offer of the week','Category tiles','Product grid with search','Basket','Delivery area and charges','Timings and location'],
+  ['WhatsApp ordering','Home delivery info','Product search','Weekly offers','Repeat previous list'],'Order groceries'),
+ salon:P('Salon / Spa','service','elegant, calm and premium',['#5b2350','#fbf4f8','#c9a15a'],
+  '"Plan your visit": pick services and see total price and duration before booking',
+  ['Hero with signature look','Service menu','Visit planner','Before and after slider','Stylists','Booking','Location'],
+  ['WhatsApp booking','Price list','Photo gallery','Bridal packages','Google Maps link'],'Book a slot'),
+ clinic:P('Clinic / Hospital','service','calm, clear and reassuring',['#0b5a84','#f4fafd','#17a398'],
+  '"Find the right visit": choose a concern area and see the matching doctor and timings',
+  ['Hero with timings visible','Services','Doctor profile','Visit finder','Appointment request','Emergency contact','Location'],
+  ['Appointment request','Doctor timings','Click to call','FAQ','Google Maps link'],'Request appointment'),
+ coaching:P('Coaching / School','course','energetic and focused',['#1d2b7a','#f6f7ff','#ff5a36'],
+  '"Course finder": pick class and goal to see the matching batch',
+  ['Hero with admissions banner','Courses','Course finder','Faculty','Batch timings','Enquiry','Location'],
+  ['Admission enquiry','Batch timetable','Results section (real data only)','Downloadable syllabus','Google Maps link'],'Enquire now'),
+ boutique:P('Boutique / Clothing','item','editorial fashion, refined',['#3d1f2b','#faf6f2','#b98b59'],
+  '"Lookbook": swipeable full-screen collections with an enquiry button on every look',
+  ['Hero lookbook','Collections','Product grid','Size guide','Custom stitching','Visit the store'],
+  ['WhatsApp enquiry','Size guide','Wishlist','New arrivals','Google Maps link'],'Enquire on WhatsApp'),
+ gym:P('Gym / Fitness','plan','bold, high-energy, dark',['#d7ff1f','#0d0f0c','#ff4d2e'],
+  '"Pick your plan": goal and duration selector that highlights the right membership',
+  ['Hero with free trial','Programs','Plan picker','Trainers','Timetable','Join now','Location'],
+  ['Free trial request','Membership plans','Class timetable','Gallery','Google Maps link'],'Start free trial'),
+ other:P('Other business','service','modern and professional',['#2b3a8f','#f7f8fc','#e8710a'],
+  '"Get a quote": pick needs and send a ready-made enquiry',
+  ['Hero','Services','How it works','Gallery','Quote builder','Contact'],
+  ['WhatsApp enquiry','Service list','Gallery','FAQ','Google Maps link'],'Get a quote')
+};

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Websites & Software for Local Businesses | Vijayawada</title>
+<meta name="claude:search" content="Landing page for a web and software studio serving local businesses, with a 3D dot globe, sample phone designs, an English and Telugu toggle and an enquiry form.">
+<meta name="description" content="Websites, billing software and booking apps for local businesses in Vijayawada.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#top" data-brand></a>
+  <nav>
+    <a href="#services" data-te="సేవలు">Services</a>
+    <a href="#demos" data-te="డిజైన్లు">Designs</a>
+    <a href="req_Collector.html">req_Collector</a>
+    <a href="#process" data-te="విధానం">Process</a>
+    <button id="lang" type="button">తెలుగు</button>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="globe" aria-hidden="true"></canvas>
+  <div class="hero-text">
+    <p class="eyebrow"><span data-city></span> · <span data-te="లోకల్ వ్యాపారాల కోసం">For local businesses</span></p>
+    <h1 data-te="మీ షాప్‌ని <em>ఆన్‌లైన్‌లో</em> నిలబెడదాం">Put your shop <em>on the map</em> online</h1>
+    <p data-te="మీ వ్యాపారానికి సరిపోయే వెబ్‌సైట్లు, బిల్లింగ్ సాఫ్ట్‌వేర్, బుకింగ్ యాప్‌లు.">Websites, billing software and booking apps built around the way your business works.</p>
+    <div class="cta">
+      <a class="btn" href="#contact" data-te="ఫ్రీ డెమో అడగండి">Get a free demo</a>
+      <a class="btn ghost" href="#demos" data-te="డిజైన్లు చూడండి">See designs</a>
+      <a class="btn ghost" href="req_Collector.html" data-te="మీ అవసరాలు చెప్పండి">Share your requirements</a>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <h2 data-te="మేము ఏం చేస్తాం">What we build</h2>
+  <div class="grid">
+    <article class="card tilt"><i>🌐</i><h3 data-te="బిజినెస్ వెబ్‌సైట్">Business website</h3><p data-te="మీ సేవలు, ఫోటోలు, అడ్రస్, వాట్సాప్ బటన్ ఒకే చోట.">Your services, photos, address and a WhatsApp button in one place.</p></article>
+    <article class="card tilt"><i>🛒</i><h3 data-te="ఆన్‌లైన్ ఆర్డర్లు">Online ordering</h3><p data-te="కస్టమర్లు ఇంటి నుంచే ఆర్డర్ చేయవచ్చు.">Customers browse your items and order from home.</p></article>
+    <article class="card tilt"><i>🧾</i><h3 data-te="బిల్లింగ్ & స్టాక్">Billing & stock</h3><p data-te="బిల్లులు, స్టాక్, రోజువారీ అమ్మకాల లెక్కలు.">Bills, stock levels and daily sales in one screen.</p></article>
+    <article class="card tilt"><i>📅</i><h3 data-te="అపాయింట్‌మెంట్ బుకింగ్">Appointment booking</h3><p data-te="క్లినిక్‌లు, సెలూన్లు, కోచింగ్ సెంటర్లకు.">For clinics, salons and coaching centres.</p></article>
+    <article class="card tilt"><i>📍</i><h3 data-te="Google లో కనిపించడం">Google presence</h3><p data-te="Google Maps & Business Profile సెటప్.">Google Maps and Business Profile setup.</p></article>
+    <article class="card tilt"><i>🛠️</i><h3 data-te="సపోర్ట్">Support</h3><p data-te="లాంచ్ తర్వాత మార్పులు, సహాయం.">Changes and help after launch.</p></article>
+  </div>
+</section>
+
+<section id="demos">
+  <h2 data-te="మీ వ్యాపారం ఎలా కనిపిస్తుంది?">How could your business look?</h2>
+  <p class="sub" data-te="ఇవి నమూనా డిజైన్లు. మీ రకం ఎంచుకోండి.">These are sample concepts. Pick your type.</p>
+  <div class="tabs">
+    <button type="button" class="on" data-demo="shop" data-te="కిరాణా">Grocery</button>
+    <button type="button" data-demo="food" data-te="రెస్టారెంట్">Restaurant</button>
+    <button type="button" data-demo="salon" data-te="సెలూన్">Salon</button>
+    <button type="button" data-demo="clinic" data-te="క్లినిక్">Clinic</button>
+  </div>
+  <div class="phone tilt" id="phone"><div class="screen"><b id="dIcon"></b><h3 id="dName"></h3><p id="dLine"></p><ul id="dList"></ul><span class="fake" id="dBtn"></span></div></div>
+</section>
+
+<section id="process">
+  <h2 data-te="4 సులభ దశలు">Four simple steps</h2>
+  <ol class="steps">
+    <li><b data-te="మాట్లాడుకుందాం">Talk</b><span data-te="మీ అవసరం చెప్పండి.">Tell us what you need.</span></li>
+    <li><b data-te="డెమో">Demo</b><span data-te="ముందు డిజైన్ చూడండి.">See a design first.</span></li>
+    <li><b data-te="తయారీ">Build</b><span data-te="మీ అభిప్రాయంతో పూర్తి చేస్తాం.">We finish it with your feedback.</span></li>
+    <li><b data-te="లాంచ్">Launch</b><span data-te="ఆన్‌లైన్‌లోకి, తర్వాత సపోర్ట్.">Go live, with support after.</span></li>
+  </ol>
+</section>
+
+<section id="contact">
+  <h2 data-te="మీ వ్యాపారం గురించి చెప్పండి">Tell us about your business</h2>
+  <form id="form">
+    <input id="fName" required placeholder="Your name" data-te-ph="మీ పేరు">
+    <input id="fBiz" required placeholder="Business name / type" data-te-ph="వ్యాపారం పేరు / రకం">
+    <textarea id="fMsg" rows="3" placeholder="What do you need?" data-te-ph="మీకు ఏం కావాలి?"></textarea>
+    <button class="btn" data-te="WhatsApp లో పంపండి">Send on WhatsApp</button>
+    <p id="note" role="status"></p>
+  </form>
+  <p class="sub" id="direct"></p>
+</section>
+</main>
+<footer>© <span id="year"></span> <span data-brand></span> · <span data-city></span></footer>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

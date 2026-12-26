@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>req_Collector | Client requirements to premium prompt</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="req.css">
+</head>
+<body class="rc">
+<header><a class="logo" href="index.html" data-brand></a><nav><button type="button" class="chip" id="import">Import client file</button><input type="file" id="file" accept=".json" hidden></nav></header>
+<main>
+  <h1>req_<em>Collector</em></h1>
+  <p class="lead">Answer a few questions. Get a build-ready brief, prompts, quote and a demo site.</p>
+  <div class="row wrap"><select id="clients" aria-label="Saved clients"></select><button type="button" class="chip" id="keep">Save client</button></div>
+  <div class="bar"><span id="bar"></span></div>
+  <p id="stepName" class="lead"></p>
+  <form id="f" autocomplete="off"></form>
+  <p id="score" class="lead"></p>
+  <div class="row"><button type="button" class="btn ghost" id="back">Back</button><button type="button" class="btn" id="next">Next</button></div>
+  <p id="msg" role="status"></p>
+  <div id="out" hidden>
+    <div class="row wrap" id="tabs"></div>
+    <pre id="text"></pre>
+    <iframe id="demo" title="Demo website preview" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" hidden></iframe>
+    <div class="row wrap">
+      <button type="button" class="btn" id="copy">Copy</button>
+      <button type="button" class="btn ghost" id="dl">Download this</button>
+      <button type="button" class="btn ghost" id="json">Save client file</button>
+      <button type="button" class="btn ghost" id="send">Send to studio (WhatsApp)</button>
+      <button type="button" class="btn ghost" id="reset">New client</button>
+    </div>
+  </div>
+</main>
+<script src="config.js"></script>
+<script src="profiles.js"></script>
+<script src="kb.js"></script>
+<script src="demo.js"></script>
+<script src="req.js"></script>
+</body>
+</html>

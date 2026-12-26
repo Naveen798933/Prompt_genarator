@@ -82,3 +82,15 @@ Business: ${$('#fBiz').value}
 Requirement: ${$('#fMsg').value || 'Please call me to discuss'}`;
   sendDetails(e.submitter?.value, `New enquiry: ${$('#fBiz').value}`, text, $('#note'));
 };
+
+$('#wa').href = `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(`Hello ${SITE.owner}, I want to know about a website for my business.`)}`;
+const slide = v => { $('.ba').style.setProperty('--p', v + '%'); };
+let touched = false;
+$('#slide').oninput = e => { touched = true; slide(e.target.value); };
+// one gentle sweep so people notice it can be dragged
+if (!still) new IntersectionObserver((es, io) => {
+  if (!es[0].isIntersecting) return; io.disconnect();
+  const t0 = performance.now();
+  (function sweep(t){ const k = Math.min(1,(t-t0)/1800); if (touched) return; const v = 50 + Math.sin(k*Math.PI*2)*25; $('#slide').value = v; slide(v); if (k < 1) requestAnimationFrame(sweep); })(t0);
+}, {threshold:.6}).observe($('.ba'));
+$$('details').forEach(d => d.addEventListener('toggle', () => anim && ScrollTrigger.refresh()));

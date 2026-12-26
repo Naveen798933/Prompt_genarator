@@ -40,6 +40,15 @@
   <p data-split data-te="మీ కస్టమర్ ముందుగా ఫోన్‌లో చూస్తాడు. అక్కడ మీ షాప్ *అద్భుతంగా* కనిపించాలి.">Your customer checks their phone before they visit. What they see there should make them *walk in.*</p>
 </section>
 
+<section id="compare">
+  <h2 data-split data-te="వెబ్‌సైట్ *ముందు,* తర్వాత">Before and *after* a website</h2>
+  <div class="ba">
+    <div class="side after"><h3 data-te="వెబ్‌సైట్‌తో">With a website</h3><ul><li data-te="ధరలు ఎప్పుడైనా కనిపిస్తాయి">Prices visible any time</li><li data-te="ఆర్డర్లు మెసేజ్‌గా వస్తాయి">Orders arrive as messages</li><li data-te="మ్యాప్ దారి చూపిస్తుంది">Map shows the way</li><li data-te="ఫోటోలు మీ పని చూపిస్తాయి">Photos show your work</li></ul></div>
+    <div class="side before"><h3 data-te="వెబ్‌సైట్ లేకుండా">Without one</h3><ul><li data-te="ధరల కోసం కస్టమర్లు కాల్ చేస్తారు">Customers call to ask prices</li><li data-te="ఆర్డర్లు మిస్ అవుతాయి">Orders get missed</li><li data-te="షాప్ కనుక్కోవడం కష్టం">Hard to find the shop</li><li data-te="ఆన్‌లైన్‌లో చూపించడానికి ఏమీ ఉండదు">Nothing to show online</li></ul></div>
+    <i></i><input type="range" id="slide" min="0" max="100" value="50" aria-label="Compare before and after">
+  </div>
+</section>
+
 <section id="work">
   <div class="head"><h2 data-split data-te="ప్రతి వ్యాపారానికి *ప్రత్యేక* రూపం">Every business gets its *own* look</h2><p data-te="ఇవి నమూనా డిజైన్లు, నిజమైన క్లయింట్లు కాదు.">Sample concepts, not real clients.</p></div>
   <div class="rail">
@@ -70,6 +79,15 @@
   </div>
 </section>
 
+<section id="faq">
+  <h2 data-split data-te="మీ *ప్రశ్నలు*">Your *questions*</h2>
+  <details><summary data-te="ఖర్చు ఎంత?">How much does it cost?</summary><p data-te="మీకు కావలసిన పేజీలు, ఫీచర్లను బట్టి ఉంటుంది. పని మొదలుపెట్టే ముందు రాతపూర్వక కొటేషన్ ఇస్తాం.">It depends on the pages and features you need. We give a written quote before any work starts.</p></details>
+  <details><summary data-te="ఎన్ని రోజులు పడుతుంది?">How long does it take?</summary><p data-te="మీ అవసరాలు, కంటెంట్ చూశాక తేదీ నిర్ణయిస్తాం.">We agree on a date after seeing your requirements and content.</p></details>
+  <details><summary data-te="నేను ఏం ఇవ్వాలి?">What do I need to give?</summary><p data-te="ధరల లిస్ట్, ఫోటోలు, అడ్రస్, సమయాలు, వాట్సాప్ నంబర్.">Your price list, photos, address, timings and WhatsApp number.</p></details>
+  <details><summary data-te="ముందు డిజైన్ చూడవచ్చా?">Can I see a design first?</summary><p data-te="అవును. తయారు చేసే ముందు డెమో చూసి మార్పులు చెప్పవచ్చు.">Yes. You see a demo and suggest changes before we build.</p></details>
+  <details><summary data-te="లాంచ్ తర్వాత సహాయం ఉంటుందా?">Is there help after launch?</summary><p data-te="అవును, లాంచ్ తర్వాత మార్పులకు సహాయం చేస్తాం. షరతులు కొటేషన్‌లో ఉంటాయి.">Yes, we support changes after launch. Terms are agreed in the quote.</p></details>
+</section>
+
 <section id="contact">
   <div class="panel">
     <h2 data-split data-te="మీ వ్యాపారం గురించి *చెప్పండి*">Tell us about your *business*</h2>
@@ -86,6 +104,7 @@
 </section>
 </main>
 <footer><div class="giant" data-city></div><p>© <span id="year"></span> <span data-brand></span></p></footer>
+<a id="wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" width="30" height="30" fill="#fff" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3zm-3.2 5h1.4l1 2.4-.9 1a7 7 0 0 0 3.8 3.6l1-1 2.3 1.1c0 1.2-1 1.9-2 1.9-3.3-.2-7-3.7-7.3-6.8 0-1.1.7-2.2.7-2.2z"/></svg></a>
 <script src="config.js"></script>
 <script src="vendor/gsap.min.js"></script>
 <script src="vendor/ScrollTrigger.min.js"></script>

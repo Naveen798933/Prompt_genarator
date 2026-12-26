@@ -240,10 +240,15 @@ $('#copy').onclick = async () => {
 };
 $('#dl').onclick = () => download(TABS[tab][2], current);
 $('#json').onclick = () => download((D.name||'client').replace(/[^\p{L}\p{N}]+/gu,'-')+'.json', JSON.stringify(D,null,2));
-$('#send').onclick = () => {
-  if (!SITE.whatsapp) { $('#msg').textContent = 'Add the studio WhatsApp number in config.js first.'; return; }
-  window.open(`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(sheet(D))}`, '_blank', 'noopener');
-};
+// only the filled details, so the message stays short enough for email apps
+function summary(d){
+  const rows = [['Business','name'],['Type','type'],['City','city'],['WhatsApp','whatsapp'],['Phone','phone'],['Goal','goal'],['Customers','audience'],['Problem','problem'],['Why choose us','usp'],['Liked websites','compete'],['Tagline','tagline'],['Items','items'],['Offer','offer'],['Timings','timings'],['Address','address'],['Style','skin'],['Languages','lang'],['Photos','photos'],['Logo','logo'],['Extra','extra'],['Budget','budget'],['Needed by','deadline']]
+    .filter(([,k]) => d[k]).map(([q,k]) => `${q}: ${k === 'type' ? TYPES[d.type].label : d[k]}`);
+  askFor(d.type).forEach((q,i) => { if (d['ask'+i]) rows.push(`${q} ${d['ask'+i]}`); });
+  return `Hello ${SITE.owner}, here are my website requirements.\n\n${rows.join('\n')}\nFeatures: ${feats(d).join(', ')}`;
+}
+['send','mail'].forEach(id => $('#'+id).onclick = () =>
+  sendDetails(id === 'send' ? 'wa' : 'mail', `Website requirements: ${D.name || 'new client'}`, summary(D), $('#msg')));
 $('#reset').onclick = () => {
   if ($('#reset').textContent !== 'Tap again to clear') { $('#reset').textContent = 'Tap again to clear'; return; }
   D = {}; PHOTOS.length = 0; save(); step = 0; $('#out').hidden = true; $('#reset').textContent = 'New client'; render();

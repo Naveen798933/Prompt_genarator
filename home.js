@@ -75,7 +75,10 @@ if (!still && matchMedia('(pointer:fine)').matches) {
 }
 $('#form').onsubmit = e => {
   e.preventDefault();
-  const text = `Hi, I am ${$('#fName').value}. Business: ${$('#fBiz').value}. ${$('#fMsg').value}`;
-  if (!SITE.whatsapp) { $('#note').textContent = 'WhatsApp number not set yet (add it in config.js).'; return; }
-  window.open(`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+  const text = `Hello ${SITE.owner}, I want to discuss a website / software for my business.
+
+Name: ${$('#fName').value}
+Business: ${$('#fBiz').value}
+Requirement: ${$('#fMsg').value || 'Please call me to discuss'}`;
+  sendDetails(e.submitter?.value, `New enquiry: ${$('#fBiz').value}`, text, $('#note'));
 };

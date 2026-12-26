@@ -208,7 +208,7 @@ Thank you! Please send: menu or price list, 6 clear photos, logo if any, timings
 5) BEFORE LAUNCH
 Please check all names, prices, timings and the phone number, and reply OK to publish.`;
 }
-const TABS = [['Master prompt',master,'master-prompt.txt'],['5 step prompts',phases,'step-prompts.txt'],['Client sheet',sheet,'requirements.txt'],['Demo website',buildDemo,'demo-website.html'],['Quote',quote,'quotation.txt'],['Messages',messages,'messages.txt']];
+const TABS = [['Master prompt',master,'master-prompt.txt'],['5 step prompts',phases,'step-prompts.txt'],['Client sheet',sheet,'requirements.txt'],['Demo website',buildDemo,'demo-website.html'],['Quote',quote,'quotation.txt'],['Messages',messages,'messages.txt'],['Ultra prompt',d => ultra(d),'ultra-prompt.txt']];
 let current = '';
 // link chivara #client pedithe client ki sheet, demo matrame
 const CLIENT = location.hash === '#client';
@@ -227,7 +227,7 @@ $('#next').onclick = () => {
   if (need) { $('#msg').textContent = 'Please enter ' + need[1] + '.'; return; }
   $('#msg').textContent = '';
   if (step < STEPS.length-1) { step++; render(); window.scrollTo(0,0); }
-  else { $('#out').hidden = false; show(); $('#out').scrollIntoView(); }
+  else { $('#out').hidden = false; if (!CLIENT) tab = 6; show(); $('#out').scrollIntoView(); }
 };
 $('#back').onclick = () => { collect(); step--; $('#msg').textContent = ''; render(); };
 function download(name, body){
